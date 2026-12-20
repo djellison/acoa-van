@@ -1,2 +1,5 @@
 .wrangler
 .DS_Store
+.claude/worktrees/
+.claude/settings.local.json
+.claude/launch.json
